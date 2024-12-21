@@ -5,6 +5,9 @@
 
 ## Documentations
 - [C++](https://en.cppreference.com/w/)
+- CMake
+  - [Tutorials](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)
+  - [References](https://cmake.org/cmake/help/latest/)
 - [Conan](https://docs.conan.io/2/)
 - [Docker](https://docs.docker.com/reference/)
 - ncurses
