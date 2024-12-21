@@ -5,6 +5,7 @@
 
 ## Documentations
 - [C++](https://en.cppreference.com/w/)
+- [Conan](https://docs.conan.io/2/)
 - [Docker](https://docs.docker.com/reference/)
 - ncurses
   - [Manual](https://invisible-island.net/ncurses/man/ncurses.3x.html)
@@ -26,3 +27,5 @@
 - [Regression Testing](https://github.com/resources/articles/software-development/regression-testing-definition-types-and-tools)
 - [Git Commit Strategies](https://trunk.io/blog/git-commit-messages-are-useless)
 - [C++ Canonical Project Structure](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1204r0.html)
+- [Eclipse Strategy](https://beingintheshadow.com/eclipse-strategy-101/)
+- [CRTP](https://en.cppreference.com/w/cpp/language/crtp) (required for better performance, yay...)
