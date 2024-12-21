@@ -8,8 +8,7 @@
 - Infrastructures and Configurations layer might necessitate more
 
 ### VCS
-- Git as Distributed VCS
-  - [Prioritized squash merges](https://trunk.io/blog/git-commit-messages-are-useless)
+- Git
 
 ## SDLC
 ### CI/CD
