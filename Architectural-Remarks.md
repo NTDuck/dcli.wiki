@@ -1,4 +1,4 @@
-> ### Overall
+### Overall
 
 ### The Domain layer
 
