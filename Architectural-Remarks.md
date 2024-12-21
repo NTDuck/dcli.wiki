@@ -1,3 +1,10 @@
-# Tech stack
-### Git
-- [Prioritized squash merges](https://trunk.io/blog/git-commit-messages-are-useless)
+# Architecture
+### Overall
+
+### The Domain layer
+
+### The Use Cases layer
+
+### The Infrastructures layer
+
+### The Configurations layer
