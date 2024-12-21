@@ -19,6 +19,7 @@
   - [Tutorials](https://fastapi.tiangolo.com)
   - [References](https://fastapi.tiangolo.com/reference/)
 - [GitHub Actions](https://docs.github.com/en/actions)
+- [Grafana](https://grafana.com/docs/grafana/latest/)
 
 ## Articles
 - [Regression Testing](https://github.com/resources/articles/software-development/regression-testing-definition-types-and-tools)
