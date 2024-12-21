@@ -4,7 +4,8 @@
 - Configurations layer might necessitate more
 
 ### Package Managers
-- Conan
+- Conan for C++ dependencies
+- Infrastructures and Configurations layer might necessitate more
 
 ### VCS
 - Git as Distributed VCS
@@ -13,9 +14,12 @@
 ## SDLC
 ### CI/CD
 - Github Workflows
+  - Automated testing
 
 ### Testing
-- Automated within CI/CD
+- Unit Testing
+- Integration Testing
+- Regression Testing
 
 ### Statis analysis
 
