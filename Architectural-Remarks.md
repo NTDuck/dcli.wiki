@@ -1,4 +1,3 @@
-# Architecture
 ### Overall
 
 ### The Domain layer
