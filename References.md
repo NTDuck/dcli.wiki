@@ -3,6 +3,23 @@
 - [Clean Architecture: A Craftsman's Guide to Software Structure and Design](https://isbnsearch.org/isbn/9780134494166)
 - [Git Notes for Professionals](https://goalkicker.com/GitBook/GitNotesForProfessionals.pdf)
 
+## Documentations
+- [Docker](https://docs.docker.com/reference/)
+- ncurses
+  - [Manual](https://invisible-island.net/ncurses/man/ncurses.3x.html)
+  - [Built-in Tutorials](https://tldp.org/HOWTO/NCURSES-Programming-HOWTO/)
+  - [Invisible Island's Tutorials](https://invisible-island.net/ncurses/ncurses-intro.html)
+- Svelte
+  - [AIO](https://svelte.dev/docs/)
+  - [Tutorials](https://svelte.dev/tutorial/)
+- discord.js
+  - [Tutorials](https://discordjs.guide)
+  - [References](https://discord.js.org/docs/packages/discord.js/main)
+- FastAPI
+  - [Tutorials](https://fastapi.tiangolo.com)
+  - [References](https://fastapi.tiangolo.com/reference/)
+- [GitHub Actions](https://docs.github.com/en/actions)
+
 ## Articles
 - [Regression Testing](https://github.com/resources/articles/software-development/regression-testing-definition-types-and-tools)
 - [Git Commit Strategies](https://trunk.io/blog/git-commit-messages-are-useless)
