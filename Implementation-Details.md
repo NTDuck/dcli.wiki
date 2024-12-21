@@ -26,3 +26,8 @@
 
 ### Deployment
 - Containerization with Docker
+
+## AI
+> because why not
+
+![image](https://github.com/user-attachments/assets/ba56db69-0834-4c40-969e-6d2712cefaa8)
