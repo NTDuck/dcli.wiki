@@ -2,6 +2,9 @@
 - [Clean Code: A Handbook of Agile Software Craftsmanship](https://isbnsearch.org/isbn/9780132350884)
 - [Clean Architecture: A Craftsman's Guide to Software Structure and Design](https://isbnsearch.org/isbn/9780134494166)
 - [Git Notes for Professionals](https://goalkicker.com/GitBook/GitNotesForProfessionals.pdf)
+>
+- [Large Scale C++ Software Design](https://isbnsearch.org/isbn/9780201633627)
+- [More C++ Gems](https://isbnsearch.org/isbn/9780521786188)
 
 ## Documentations
 - [C++](https://en.cppreference.com/w/)
