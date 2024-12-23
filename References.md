@@ -35,3 +35,5 @@
 - [C++ Canonical Project Structure](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1204r0.html)
 - [Eclipse Strategy](https://beingintheshadow.com/eclipse-strategy-101/)
 - [CRTP](https://en.cppreference.com/w/cpp/language/crtp) (required for better performance, yay...)
+>
+- [Temporal coupling](https://blog.ploeh.dk/2011/05/24/DesignSmellTemporalCoupling/)
