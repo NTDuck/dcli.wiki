@@ -6,7 +6,7 @@
     - [x] Set up single-configuration workflow for deterministically successful distributed compilation
     - [ ] Set up CTest
     - [ ] Allow multiple configurations (Debug/Release)
-    - [ ] Configure Debug/Release with e.g. compiler flags
+    - [x] Configure Debug/Release with e.g. compiler flags
   - [ ] Set up Docker for containerization
   - [ ] Set up logging
   - [ ] Set up basic CI/CD pipeline
