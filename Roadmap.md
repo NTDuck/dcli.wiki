@@ -1,8 +1,20 @@
-- [ ] Set up Application structure
-- [ ] Set up Solution and Problem Domains
-- [ ] Set up Conan, CI/CD pipeline, logging, etc.
-- [ ] Basic features with rudimentary dataproviders (e.g. in-memory)
-- [ ] UI with ncurses
+- [ ] Set up basic configurations
+  - [x] Set up Canonical C++ Project Structure with dummy `StringNormalizer`
+  - [x] Set up CMake
+    - [x] Allow successful compilation
+  - [ ] Set up Conan for distributed consumption of dependencies
+    - [x] Set up single-configuration workflow for deterministically successful distributed compilation
+    - [ ] Set up CTest
+    - [ ] Allow multiple configurations (Debug/Release)
+    - [ ] Configure Debug/Release with e.g. compiler flags
+  - [ ] Set up Docker for containerization
+  - [ ] Set up logging
+  - [ ] Set up basic CI/CD pipeline
+  - [ ] Language compatibility test
+>
+- [ ] Set up application Architecture
+- [ ] Set up partial business logic with Todolist (using in-memory infrastructures)
+- [ ] Create UI for Todolist with ncurses
 >
 - [ ] Persistence
 - [ ] Centralization
