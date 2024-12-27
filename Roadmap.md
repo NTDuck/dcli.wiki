@@ -1,12 +1,8 @@
 - [ ] Set up basic configurations
-  - [x] Set up Canonical C++ Project Structure with dummy `StringNormalizer`
-  - [x] Set up CMake
-    - [x] Allow successful compilation
-  - [ ] Set up Conan for distributed consumption of dependencies
-    - [x] Set up single-configuration workflow for deterministically successful distributed compilation
-    - [ ] Set up CTest
-    - [ ] Allow multiple configurations (Debug/Release)
-    - [x] Configure Debug/Release with e.g. compiler flags
+  - [ ] Set up a build system/package manager/project manager that
+    - Allow efficient, optimized, and deterministic cross-platform, multi-configuration, compiler-agnostic compilation
+    - Allow integration with testing libraries (doctest, gtest)
+    - Allow easy installation/removal of third-party dependencies
   - [ ] Set up Docker for containerization
   - [ ] Set up logging
   - [ ] Set up basic CI/CD pipeline
