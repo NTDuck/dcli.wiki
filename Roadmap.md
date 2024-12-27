@@ -1,8 +1,9 @@
 - [ ] Set up basic configurations
-  - [ ] Set up a build system/package manager/project manager that
-    - Allow efficient, optimized, and deterministic cross-platform, multi-configuration, compiler-agnostic compilation
-    - Allow integration with testing libraries (doctest, gtest)
-    - Allow installation/removal of third-party dependencies with minimal effort
+  - [ ] Set up a build system/package manager/project manager that:
+    - allows efficient, optimized, and deterministic compilation that is cross-platform, multi-configuration, and compiler-agnostic
+    - allows integration with testing libraries e.g. doctest
+    - allows installation/removal of third-party dependencies with minimal effort
+    - requires minimal dependency
   - [ ] Set up Docker for containerization
   - [ ] Set up logging
   - [ ] Set up basic CI/CD pipeline
