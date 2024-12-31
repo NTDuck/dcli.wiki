@@ -1,6 +1,6 @@
 - [ ] Set up basic configurations
   - [ ] Set up build system/package manager/project manager
-  - [ ] Set up 
+  - [ ] Set up static analysis
   - [ ] Set up Docker for containerization
   - [ ] Set up logging
   - [ ] Set up basic CI/CD pipeline
