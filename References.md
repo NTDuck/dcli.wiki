@@ -7,16 +7,8 @@
 - [More C++ Gems](https://isbnsearch.org/isbn/9780521786188)
 
 ## Documentations
-- [C++](https://en.cppreference.com/w/)
-- CMake
-  - [Tutorials](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)
-  - [References](https://cmake.org/cmake/help/latest/)
-- [Conan](https://docs.conan.io/2/)
+- Rust
 - [Docker](https://docs.docker.com/reference/)
-- ncurses
-  - [Manual](https://invisible-island.net/ncurses/man/ncurses.3x.html)
-  - [Built-in Tutorials](https://tldp.org/HOWTO/NCURSES-Programming-HOWTO/)
-  - [Invisible Island's Tutorials](https://invisible-island.net/ncurses/ncurses-intro.html)
 - Svelte
   - [AIO](https://svelte.dev/docs/)
   - [Tutorials](https://svelte.dev/tutorial/)
@@ -37,3 +29,6 @@
 - [CRTP](https://en.cppreference.com/w/cpp/language/crtp) (required for better performance, yay...)
 >
 - [Temporal coupling](https://blog.ploeh.dk/2011/05/24/DesignSmellTemporalCoupling/)
+
+## Inspirations
+- [Spotify on Terminal](https://github.com/Rigellute/spotify-tui)
