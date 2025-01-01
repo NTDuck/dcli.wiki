@@ -7,8 +7,8 @@
 - [More C++ Gems](https://isbnsearch.org/isbn/9780521786188)
 
 ## Documentations
-- Rust
-- [Docker](https://docs.docker.com/reference/)
+- Rust & Cargo
+- Docker
 - Svelte
   - [AIO](https://svelte.dev/docs/)
   - [Tutorials](https://svelte.dev/tutorial/)
@@ -22,13 +22,16 @@
 - [Grafana](https://grafana.com/docs/grafana/latest/)
 
 ## Articles
+> HLD
+- [LoB](https://htmx.org/essays/locality-of-behaviour/)
+- [Eclipse Strategy](https://beingintheshadow.com/eclipse-strategy-101/)
+- [Temporal coupling](https://blog.ploeh.dk/2011/05/24/DesignSmellTemporalCoupling/)
+> LLD
+- [CRTP](https://en.cppreference.com/w/cpp/language/crtp)
+- [C++ Canonical Project Structure](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1204r0.html)
+> Practices
 - [Regression Testing](https://github.com/resources/articles/software-development/regression-testing-definition-types-and-tools)
 - [Git Commit Strategies](https://trunk.io/blog/git-commit-messages-are-useless)
-- [C++ Canonical Project Structure](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1204r0.html)
-- [Eclipse Strategy](https://beingintheshadow.com/eclipse-strategy-101/)
-- [CRTP](https://en.cppreference.com/w/cpp/language/crtp) (required for better performance, yay...)
->
-- [Temporal coupling](https://blog.ploeh.dk/2011/05/24/DesignSmellTemporalCoupling/)
 
 ## Inspirations
 - [Spotify on Terminal](https://github.com/Rigellute/spotify-tui)
