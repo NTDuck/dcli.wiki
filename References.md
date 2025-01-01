@@ -7,7 +7,7 @@
 - [More C++ Gems](https://isbnsearch.org/isbn/9780521786188)
 
 ## Documentations
-- Rust & Cargo
+- [Rust](https://doc.rust-lang.org/stable/book/) & [Cargo](https://doc.rust-lang.org/cargo/)
 - Docker
 - Svelte
   - [AIO](https://svelte.dev/docs/)
