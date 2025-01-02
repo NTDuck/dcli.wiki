@@ -34,4 +34,5 @@
 - [Git Commit Strategies](https://trunk.io/blog/git-commit-messages-are-useless)
 
 ## Inspirations
+- [ncurses but way cooler](https://nick-black.com/htp-notcurses.pdf)
 - [Spotify on Terminal](https://github.com/Rigellute/spotify-tui)
