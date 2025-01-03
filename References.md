@@ -32,6 +32,7 @@
 > Practices
 - [Regression Testing](https://github.com/resources/articles/software-development/regression-testing-definition-types-and-tools)
 - [Git Commit Strategies](https://trunk.io/blog/git-commit-messages-are-useless)
+- [**Sem**matic **Ver**sioning](https://semver.org)
 
 ## Inspirations
 - [ncurses but way cooler](https://nick-black.com/htp-notcurses.pdf)
