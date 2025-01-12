@@ -29,6 +29,7 @@
 > LLD
 - [CRTP](https://en.cppreference.com/w/cpp/language/crtp)
 - [C++ Canonical Project Structure](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1204r0.html)
+- [RAII](https://en.cppreference.com/w/cpp/language/raii)
 > Practices
 - [Regression Testing](https://github.com/resources/articles/software-development/regression-testing-definition-types-and-tools)
 - [Git Commit Strategies](https://trunk.io/blog/git-commit-messages-are-useless)
