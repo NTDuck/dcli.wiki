@@ -1,15 +1,25 @@
 - [ ] Set up basic configurations
   - [ ] Set up build system/package manager/project manager
-  - [ ] Set up static analysis
+  - [ ] Set up static analysis toolchain
   - [ ] Set up Docker for containerization
-  - [ ] Set up logging
+  - [ ] Set up logging (cross-cutting concern, might be paired with AOP/DI framework. Hwo to decouple them?)
   - [ ] Set up basic CI/CD pipeline
-  - [ ] Language compatibility test
+  - [ ] Set up a preliminary architecture with:
+    - Business rules: Todolist
+      - Primary actor: User
+      - Entities: Task with description and binary-state
+      - Policies:
+        - A Task's description's length must be between 1 and 32 characters
+      - Use cases:
+        - Add a Task with inputted description to the todolist
+        - Update the description of an existing, active Task
+        - Mark an existing, active Task as inactive
+        - Remove a Task from the todolist
+        - View all Tasks; View all active Tasks; View all inactive Tasks (ordering?)
+        - Clear the todolist
+      - Persistence: in-memory stub
+      - IO: console
+      - Architecture: Clean Architecture with deployment level's decoupling
 >
-- [ ] Set up application Architecture
-- [ ] Set up partial business logic with Todolist (using in-memory infrastructures)
-- [ ] Create UI for Todolist with ncurses
->
-- [ ] Persistence
 - [ ] Centralization
 - [ ] Delivery Optimizations
