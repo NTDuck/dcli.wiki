@@ -4,7 +4,7 @@
   - [ ] Set up Docker for containerization
   - [ ] Set up logging (cross-cutting concern, might be paired with AOP/DI framework. Hwo to decouple them?)
   - [ ] Set up basic CI/CD pipeline
-  - [ ] Set up a preliminary architecture with:
+  - [ ] Set up preliminary architecture with:
     - Business rules: Todolist
       - Primary actor: User
       - Entities: Task with description and binary-state
@@ -17,9 +17,9 @@
         - Remove a Task from the todolist
         - View all Tasks; View all active Tasks; View all inactive Tasks (ordering?)
         - Clear the todolist
-      - Persistence: in-memory stub
-      - IO: console
-      - Architecture: Clean Architecture with deployment level's decoupling
+    - Persistence: in-memory stub
+    - IO: console
+    - Architecture: Clean Architecture with deployment level's decoupling
 >
 - [ ] Centralization
 - [ ] Delivery Optimizations
