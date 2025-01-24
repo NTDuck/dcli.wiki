@@ -21,5 +21,7 @@
     - IO: console
     - Architecture: Clean Architecture with deployment level's decoupling
 >
+- [ ] Scale horizontally
+- [ ] Scale vertically
 - [ ] Centralization
 - [ ] Delivery Optimizations
