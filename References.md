@@ -22,16 +22,15 @@
 - [Grafana](https://grafana.com/docs/grafana/latest/)
 
 ## Articles
-> HLD
+- [Maarten Vandeperre](https://developers.redhat.com/author/maarten-vandeperre)'s take on [Clean Architecture](https://developers.redhat.com/articles/2023/08/08/implementing-clean-architecture-solutions-practical-example)
+- Plainionist's take on [Clean Architecture](https://www.plainionist.net/series/ImplementingCleanArchitecture/)
 - [LoB](https://htmx.org/essays/locality-of-behaviour/)
 - [Eclipse Strategy](https://beingintheshadow.com/eclipse-strategy-101/)
 - [Temporal coupling](https://blog.ploeh.dk/2011/05/24/DesignSmellTemporalCoupling/)
-> LLD
 - [CRTP](https://en.cppreference.com/w/cpp/language/crtp)
 - [C++ Canonical Project Structure](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p1204r0.html)
 - [RAII](https://en.cppreference.com/w/cpp/language/raii)
 - [POLA](https://en.wikipedia.org/wiki/Principle_of_least_astonishment)
-> Practices
 - [Regression Testing](https://github.com/resources/articles/software-development/regression-testing-definition-types-and-tools)
 - [Git Commit Strategies](https://trunk.io/blog/git-commit-messages-are-useless)
 - [**Sem**atic **Ver**sioning](https://semver.org)
