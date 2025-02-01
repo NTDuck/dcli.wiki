@@ -22,6 +22,7 @@
 - [Grafana](https://grafana.com/docs/grafana/latest/)
 
 ## Articles
+- Uncle Bob's [Clean Architecture](https://blog.cleancoder.com/uncle-bob/2011/11/22/Clean-Architecture.html)
 - [Maarten Vandeperre](https://developers.redhat.com/author/maarten-vandeperre)'s take on [Clean Architecture](https://developers.redhat.com/articles/2023/08/08/implementing-clean-architecture-solutions-practical-example)
 - Plainionist's take on [Clean Architecture](https://www.plainionist.net/series/ImplementingCleanArchitecture/)
 - [LoB](https://htmx.org/essays/locality-of-behaviour/)
