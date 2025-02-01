@@ -19,7 +19,7 @@
   - [Tutorials](https://fastapi.tiangolo.com)
   - [References](https://fastapi.tiangolo.com/reference/)
 - [GitHub Actions](https://docs.github.com/en/actions)
-- [Grafana](https://grafana.com/docs/grafana/latest/)
+- OTEL-LGTM
 
 ## Articles
 - Uncle Bob's [Clean Architecture](https://blog.cleancoder.com/uncle-bob/2011/11/22/Clean-Architecture.html)
