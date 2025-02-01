@@ -4,22 +4,18 @@
   - [ ] Set up Docker for containerization
   - [ ] Set up logging (cross-cutting concern, might be paired with AOP/DI framework. Hwo to decouple them?)
   - [ ] Set up basic CI/CD pipeline
-  - [ ] Set up preliminary architecture with:
-    - Business rules: Todolist
-      - Primary actor: User
-      - Entities: Task with description and binary-state
-      - Policies:
-        - A Task's description's length must be between 1 and 32 characters
-      - Use cases:
-        - Add a Task with inputted description to the todolist
-        - Update the description of an existing, active Task
-        - Mark an existing, active Task as inactive
-        - Remove a Task from the todolist
-        - View all Tasks; View all active Tasks; View all inactive Tasks (ordering?)
-        - Clear the todolist
-    - Persistence: in-memory stub
-    - IO: console
+  - [ ] Set up preliminary architecture:
     - Architecture: Clean Architecture with deployment level's decoupling
+    - Business rules: CRUD operations around a todo-list
+    - [x] Complete preliminary domain layer
+    - [x] Complete preliminary use cases layer (interactors monolithically coupled with I/O boundaries)
+    - [x] Complete infrastructures/dataproviders layer (with in-memory storage)
+    - [ ] Complete the rest (MVPC for console GUI, either at infrastructures/adapters or configurations)
+    - [ ] Wire everything at configurations layer using a DI framework (teloc/shaku/etc.)
+    - [ ] Renovate domain layer using explicit DDD concepts _appropriately_
+    - [ ] Renovate use cases layer by decoupling interactors with I/O boundaries
+    - [ ] ...
+    - [ ] Profiling & optimizations
 >
 - [ ] Scale horizontally
 - [ ] Scale vertically
