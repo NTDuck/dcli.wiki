@@ -21,3 +21,8 @@
 - [ ] Scale vertically
 - [ ] Centralization
 - [ ] Delivery Optimizations
+
+Quick todolist:
+- Finish smart pointer implementation - provide many concrete wrappers, all usable under same alias
+- NewType
+- Refactor testing (convention + lib?)
