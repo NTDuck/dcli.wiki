@@ -23,6 +23,6 @@
 - [ ] Delivery Optimizations
 
 Quick todolist:
-- Finish smart pointer implementation - provide many concrete wrappers, all usable under same alias
-- NewType
-- Refactor testing (convention + lib?)
+- Implement `archery`'s `SharedPointer` and `SharedPointerKind`
+- `New` and `NewType` into `lombok`
+- 100% unit test coverage
