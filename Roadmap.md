@@ -23,6 +23,5 @@
 - [ ] Delivery Optimizations
 
 Quick todolist:
-- Implement `archery`'s `SharedPointer` and `SharedPointerKind`
-- `New` and `NewType` into `lombok`
+- `New` and `NewType` into a dedicated crate
 - 100% unit test coverage
