@@ -12,8 +12,8 @@
     - [x] Complete infrastructures/dataproviders layer (with in-memory storage)
     - [ ] Complete the rest (MVPC for console GUI, either at infrastructures/adapters or configurations)
     - [ ] Wire everything at configurations layer using a DI framework (teloc/shaku/etc.)
-    - [ ] Renovate domain layer using explicit DDD concepts _appropriately_
-    - [ ] Renovate use cases layer by decoupling interactors with I/O boundaries
+    - [x] Renovate domain layer using explicit DDD concepts _appropriately_
+    - [x] Renovate use cases layer by decoupling interactors with I/O boundaries
     - [ ] ...
     - [ ] Profiling & optimizations
 >
